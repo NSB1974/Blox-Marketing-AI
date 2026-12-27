@@ -29,7 +29,7 @@ The platform tool descriptions follow the [Bloxology About page](https://bloxolo
 
 ## BLOX publication checklist
 
-The information page deliberately displays the network and contract as unconfirmed. No official address or approved utility was supplied. Before publishing, obtain the full address and network from the project owner, compare them with the corresponding network explorer, and record the source and review date. Update `public/blox.html` with the confirmed information and approved utility, eligibility and limitations. Have the risk disclosures reviewed for the intended jurisdictions. Do not identify a token by ticker alone.
+The information page displays Base and the contract address supplied by the project owner, with a BaseScan link. Independent on-chain token metadata has not been confirmed. Before public launch, compare the address with the network explorer and record the source and review date. Update `public/blox.html` with approved utility, eligibility and limitations when available. Have the risk disclosures reviewed for the intended jurisdictions. Do not identify a token by ticker alone.
 
 ## Analytics
 
