@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloxology · Marketing Studio</title>
+<link rel="stylesheet" href="/styles.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark"><i></i><i></i><i></i></div><div><strong>Bloxology</strong><small>MARKETING STUDIO</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav aria-label="Workspace">
+      <button class="nav active" data-page="studio"><span class="nav-icon">✦</span> Campaign studio</button>
+      <button class="nav" data-page="catalog"><span class="nav-icon">▦</span> Product catalog</button>
+      <button class="nav" data-page="library"><span class="nav-icon">▤</span> Campaign library</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="workspace-avatar">B</div><div><strong>Bloxology</strong><small>Local workspace</small></div></div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <b id="crumb">Campaign studio</b></div><div class="status" id="status"><span class="dot"></span> Checking connection</div></header>
+    <div class="content">
+      <section id="studio" class="page">
+        <div class="hero">
+          <div class="hero-copy"><div class="eyebrow"><span>✦</span> BLOXOLOGY MARKETING</div>
+          <h1>Campaign studio</h1>
+          <p>Turn your product catalog into thoughtful, channel-ready marketing campaigns.</p></div>
+          <svg class="hero-art" viewBox="0 0 340 210" aria-hidden="true">
+            <defs><linearGradient id="face" x2="1" y2="1"><stop stop-color="#bcaaff"/><stop offset="1" stop-color="#8468f4"/></linearGradient></defs>
+            <g fill="none" stroke="#aa98ff" opacity=".28"><ellipse cx="176" cy="112" rx="148" ry="54" transform="rotate(-18 176 112)"/><ellipse cx="176" cy="112" rx="118" ry="73" transform="rotate(20 176 112)"/></g>
+            <g transform="translate(92 30)"><path d="M77 0 151 38 77 77 3 38Z" fill="#d8ceff"/><path d="M3 38 77 77 77 151 3 111Z" fill="url(#face)"/><path d="M77 77 151 38 151 112 77 151Z" fill="#6044c9"/>
+            <path d="M77 11 130 38 77 65 24 38Z" fill="#ede8ff"/><ellipse cx="77" cy="36" rx="22" ry="12" fill="#a58bf9"/><ellipse cx="77" cy="32" rx="22" ry="11" fill="#c4b2ff"/>
+            <path d="M17 64 62 88M17 77 62 101" stroke="#d1c4ff" stroke-width="3" opacity=".6"/></g>
+            <g fill="#f2edff"><path d="M62 46 65 55 74 58 65 61 62 70 59 61 50 58 59 55Z"/><path d="M279 125 281 131 287 133 281 135 279 141 277 135 271 133 277 131Z"/><circle cx="266" cy="42" r="3"/><circle cx="58" cy="147" r="3"/></g>
+          </svg>
+        </div>
+        <div class="section-heading"><div><div class="kicker">CREATE</div><h2>Build a campaign</h2></div><button class="text-button" data-go="catalog">Manage products <span>↗</span></button></div>
+        <div class="studio-grid">
+          <form id="brief-form" class="card form-card">
+            <div class="card-title"><span class="square">✦</span><div><h3>Campaign brief</h3><p>Choose what to promote and where.</p></div></div>
+            <label for="product">Product</label><select id="product" required></select>
+            <div class="two-col"><div><label for="channel">Channel</label><select id="channel"></select></div><div><label for="goal">Goal</label><select id="goal"></select></div></div>
+            <label for="tone">Tone of voice</label><select id="tone"><option>Professional</option><option>Friendly</option><option>Playful</option><option>Inspirational</option><option>Concise</option></select>
+            <label for="notes">Additional direction <span class="optional">Optional</span></label><textarea id="notes" rows="3" maxlength="1500" placeholder="Add a launch theme, audience detail, or offer…"></textarea>
+            <button class="primary" type="submit" id="generate">✦ &nbsp; Generate campaign</button>
+            <p class="hint" id="form-hint">Review generated copy before publishing.</p>
+          </form>
+          <div class="card output-card">
+            <div class="card-title"><span class="square lavender">▤</span><div><h3>Campaign preview</h3><p>Your generated drafts appear here.</p></div></div>
+            <div id="preview" class="empty"><div class="empty-icon">✧</div><strong>Ready when you are</strong><p>Generate a campaign to preview and save your copy.</p></div>
+          </div>
+        </div>
+      </section>
+      <section id="catalog" class="page" hidden>
+        <div class="page-heading"><div class="kicker">WORKSPACE</div><h1>Product catalog</h1><p>Maintain the product facts used in your campaigns.</p></div>
+        <div class="catalog-grid"><div class="card"><h3>Products</h3><p class="muted">Sample entries are editable. Replace them with your real catalog.</p><div id="product-list"></div></div>
+        <form id="product-form" class="card"><h3 id="product-form-title">Add a product</h3>
+          <label for="product-name">Product name</label><input id="product-name" required maxlength="120">
+          <label for="product-description">Verified description</label><textarea id="product-description" required maxlength="2000" rows="5"></textarea>
+          <label for="product-audience">Target audience</label><input id="product-audience" maxlength="500" placeholder="Who is it for?">
+          <button class="primary" type="submit">Save product</button><button type="button" id="cancel-edit" class="secondary" hidden>Cancel edit</button>
+        </form></div>
+      </section>
+      <section id="library" class="page" hidden>
+        <div class="page-heading"><div class="kicker">WORKSPACE</div><h1>Campaign library</h1><p>Review the drafts saved in this browser.</p></div>
+        <div id="campaign-list" class="card"></div>
+      </section>
+    </div>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
